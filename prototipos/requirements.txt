@@ -1,0 +1,7 @@
+pyzmq
+opencv-python
+numpy
+PySide6
+fastapi
+uvicorn[standard]
+psutil
