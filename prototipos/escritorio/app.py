@@ -36,9 +36,9 @@ class Receptor(QThread):
     def run(self) -> None:
         """Bucle del hilo: recibe frames del simulador hasta que se llama a parar()."""
         contexto = zmq.Context()
-        socket = contexto.socket(zmq.SUB)
+        socket = contexto.socket(zmq.SUB)  # suscriptor: solo recibe
         socket.setsockopt(zmq.RCVHWM, 2)  # limita la cola de entrada a 2 mensajes
-        socket.setsockopt(zmq.SUBSCRIBE, b"")
+        socket.setsockopt(zmq.SUBSCRIBE, b"")  # b"" = recibir todos los mensajes
         socket.connect(DIRECCION)
         poller = zmq.Poller()
         poller.register(socket, zmq.POLLIN)

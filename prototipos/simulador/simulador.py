@@ -52,8 +52,8 @@ def main() -> None:
     args = parser.parse_args()
 
     contexto = zmq.Context()
-    socket = contexto.socket(zmq.PUB)
-    socket.setsockopt(zmq.SNDHWM, 2)  # no acumular frames si nadie los recoge
+    socket = contexto.socket(zmq.PUB)  # publicador: solo envía
+    socket.setsockopt(zmq.SNDHWM, 2)  # limita la cola de salida a 2 mensajes para no acumular frames
     socket.bind(args.direccion)
     print(f"Publicando en {args.direccion} a {args.fps} fps. Ctrl+C para parar.")
 
