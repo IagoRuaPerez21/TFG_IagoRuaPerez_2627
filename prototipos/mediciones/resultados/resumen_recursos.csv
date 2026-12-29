@@ -1,0 +1,7 @@
+fichero,prototipo,muestras,cpu_media_pct,cpu_p95_pct,ram_media_mb,ram_max_mb
+recursos_escritorio_20261229_123708.csv,escritorio,111,6.53,9.19,84.41,95.1
+recursos_escritorio_20261229_124238.csv,escritorio,111,6.43,9.19,83.23,92.1
+recursos_escritorio_20261229_124351.csv,escritorio,111,5.77,8.2,83.69,93.9
+recursos_web_20261229_124653.csv,web,111,16.98,21.86,1466.14,1490.1
+recursos_web_20261229_124815.csv,web,111,16.95,20.31,1488.56,1511.2
+recursos_web_20261229_124931.csv,web,111,17.78,20.7,1489.7,1504.0
